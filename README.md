@@ -1,1 +1,1 @@
-My first repository
+This data is from conflict branch
